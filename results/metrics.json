@@ -1,0 +1,34 @@
+{
+  "rows": 1599,
+  "premium": 217,
+  "standard": 1382,
+  "train_rows": 1279,
+  "test_rows": 320,
+  "threshold": 0.5,
+  "accuracy": 0.9125,
+  "balanced_accuracy": 0.8610528083284359,
+  "precision": 0.6415094339622641,
+  "recall": 0.7906976744186046,
+  "f1": 0.7083333333333334,
+  "roc_auc": 0.9386281588447654,
+  "average_precision": 0.8169224181372593,
+  "oob_accuracy": 0.8514464425332291,
+  "cv_balanced_accuracy_mean": 0.7957013574660634,
+  "cv_balanced_accuracy_std": 0.047035820542700585,
+  "best_cv_balanced_accuracy": 0.7957013574660634,
+  "best_params": {
+    "max_depth": 8,
+    "min_samples_split": 5,
+    "n_estimators": 150
+  },
+  "confusion_matrix": [
+    [
+      258,
+      19
+    ],
+    [
+      9,
+      34
+    ]
+  ]
+}
