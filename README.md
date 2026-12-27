@@ -1,5 +1,9 @@
 ![Wine Quality Grading](assets/project_header.svg)
 
+[![Live demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F70?style=for-the-badge)](https://kalyan870.github.io/trainlyze-task3-wine-quality/)
+
+🌐 **Live app:** [https://kalyan870.github.io/trainlyze-task3-wine-quality/](https://kalyan870.github.io/trainlyze-task3-wine-quality/)
+
 # Trainlyze Task 3 — Project 2: Wine Quality Grading
 
 [Notebook](notebooks/wine_quality.ipynb) · [Metrics](results/metrics.json) · [Reports](docs/) · [Source](train_project.py)
