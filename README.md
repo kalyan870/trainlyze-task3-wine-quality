@@ -1,4 +1,10 @@
+![Wine Quality Grading](assets/project_header.svg)
+
 # Trainlyze Task 3 — Project 2: Wine Quality Grading
+
+[Notebook](notebooks/wine_quality.ipynb) · [Metrics](results/metrics.json) · [Reports](docs/) · [Source](train_project.py)
+
+**Held-out accuracy** 91.25%  |  **ROC-AUC** 0.939  |  **Recall** 79.07%
 
 This project grades red wine as premium when its recorded sensory quality score is at least 7. It uses the UCI Wine Quality dataset, with 1,599 samples and 11 physicochemical predictors.
 
@@ -65,3 +71,11 @@ python -m jupyter notebook notebooks/wine_quality.ipynb
 ## Source and limitations
 
 [UCI Wine Quality dataset](https://archive.ics.uci.edu/dataset/186/wine+quality). These labels reflect sensory scores in a historical red wine dataset. Results may not generalize to other vineyards or white wines. Feature importance measures impurity reduction and does not establish causality. Tree disagreement is descriptive, not calibrated uncertainty.
+
+## Predict from a JSON file
+
+```bash
+python predict.py example.json
+```
+
+The included example contains one real dataset feature record. The command loads the saved model and prints a probability and predicted class. Train first if the model file is missing.

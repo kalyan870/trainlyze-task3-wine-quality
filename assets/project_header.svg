@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260" role="img" aria-label="Wine Quality Grading">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102538"/><stop offset="1" stop-color="#213C55"/></linearGradient></defs>
+ <rect width="1100" height="260" rx="18" fill="url(#bg)"/>
+ <path d="M0 230 H1100" stroke="#C87591" stroke-width="3"/>
+ <g font-family="Segoe UI,Arial,sans-serif"><text x="44" y="49" font-size="15" letter-spacing="3" fill="#C87591">TRAINLYZE / MACHINE LEARNING / TASK 3</text>
+ <text x="44" y="115" font-size="44" font-weight="700" fill="#F4F8FB">Wine Quality Grading</text>
+ <text x="46" y="153" font-size="22" fill="#BDCEDB">Chemical analysis • Random Forest</text>
+ <text x="46" y="203" font-size="16" fill="#BDCEDB">PROJECT 2  ·  EXECUTED NOTEBOOK  ·  REPRODUCIBLE PIPELINE</text></g>
+ <g stroke="#C87591" stroke-width="2.5" fill="none" opacity=".85"><path d="M900 58 L851 108 M900 58 L952 108 M851 108 L819 160 M851 108 L881 160 M952 108 L925 160 M952 108 L991 160 M881 160 L862 205 M925 160 L945 205"/></g>
+ <g fill="#C87591"><circle cx="900" cy="58" r="7"/><circle cx="851" cy="108" r="7"/><circle cx="952" cy="108" r="7"/><circle cx="819" cy="160" r="7"/><circle cx="881" cy="160" r="7"/><circle cx="925" cy="160" r="7"/><circle cx="991" cy="160" r="7"/><circle cx="862" cy="205" r="7"/><circle cx="945" cy="205" r="7"/></g></svg>
