@@ -6,6 +6,14 @@
 
 # Trainlyze Task 3 — Project 2: Wine Quality Grading
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://kalyan870.github.io/trainlyze-task3-wine-quality/)
+
+🌐 **Live App:** [https://kalyan870.github.io/trainlyze-task3-wine-quality/](https://kalyan870.github.io/trainlyze-task3-wine-quality/)
+
+<!-- live-demo:end -->
+
+
 [Notebook](notebooks/wine_quality.ipynb) · [Metrics](results/metrics.json) · [Reports](docs/) · [Source](train_project.py)
 
 **Held-out accuracy** 91.25%  |  **ROC-AUC** 0.939  |  **Recall** 79.07%
